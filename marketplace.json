@@ -1,0 +1,15 @@
+{
+  "name": "extension-builder",
+  "displayName": "Extension Builder",
+  "description": "Interactive tool for creating new extensions with scaffolding, templates, and live preview.",
+  "category": "Developer",
+  "recommended": false,
+  "hidden": false,
+  "uninstallable": true,
+  "provides": ["dev-tools", "extension-scaffolding"],
+  "requires": [],
+  "requiresImageDeps": [],
+  "minCoreVersion": "0.0.0",
+  "author": "Waiveo",
+  "license": "MIT"
+}

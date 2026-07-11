@@ -1,0 +1,13 @@
+{
+  "name": "extension-builder",
+  "version": "1.0.2",
+  "type": "module",
+  "main": "index.js",
+  "description": "Scaffold and build new Waiveo extensions.",
+  "waiveo": {
+    "displayName": "Extension Builder",
+    "category": "Development",
+    "description": "Scaffold and build new Waiveo extensions.",
+    "hidden": true
+  }
+}
